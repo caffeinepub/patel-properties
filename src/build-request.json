@@ -1,0 +1,62 @@
+{
+  "kind": "build_request",
+  "title": "Replace property photos with real images and update color scheme to blue and white",
+  "projectName": "Patel Properties",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-18",
+      "text": "Replace all PropertyCard image arrays in frontend/src/pages/UnitsPage.tsx with the 8 uploaded real property photos (08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg for bathroom, IMG_1678.PNG and IMG_1677.jpg for bedrooms, IMG_1680.PNG for bedroom with closet, e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp for exterior, IMG_1675.PNG and IMG_1676.PNG for kitchens, IMG_1679.jpg for bathroom hallway). For 436 Whitener Dr, organize photos by room type in natural flow (kitchen → bedroom → bathroom → exterior). For 526 Whitener Dr, use a selection from these same photos to replace all placeholder images.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "use these images",
+          "they are for 436 whitener but get rid of the 526 faKE IMAGES, replace them all with any of these, by room type maybe but likle it flows"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 8 uploaded photos are integrated into the UnitsPage property galleries",
+        "436 Whitener Dr displays photos organized by room type in logical flow",
+        "526 Whitener Dr has all placeholder images replaced with selections from the uploaded photos",
+        "No AI-generated placeholder images remain on either property listing"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Update the site-wide color scheme from the current warm earth-tone palette (terracotta primary, sage secondary, amber accent) to a blue and white palette. Modify the CSS custom properties in frontend/src/index.css to use blue as the primary color and white as the background/secondary color, maintaining appropriate contrast ratios for accessibility. Update both light and dark mode color variables.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "yes and change the color schem to blue and white"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary color variables updated to blue shades in frontend/src/index.css",
+        "Background and secondary colors updated to white/light shades",
+        "Both light and dark mode color variables reflect the new blue and white scheme",
+        "All pages display the new color scheme consistently",
+        "Text contrast meets WCAG accessibility standards"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify backend/main.mo as this is a frontend-only change",
+    "Preserve the existing PropertyCard component structure and functionality",
+    "Maintain responsive design and mobile-friendly layout"
+  ],
+  "nonGoals": [
+    "Creating new pages or modifying navigation",
+    "Changing the property information or descriptions",
+    "Modifying the Layout, Navigation, or other shared components beyond color updates"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-all-propertycard-image-arrays-in-frontend-src-pages-unitspage-tsx-with-the-8-uploaded-real-property-photos-08b3a2ed-d26f-4890-8fdc-bffb02f25a5a-jpg-for-bathroom-img-1678-png-and-img-1677-jpg-for-bedrooms-img-1680-png-for-bedroom-with-closet-e7f5f1f2c6f344386f758f1572261600-cc-ft-768-webp-for-exterior-img-1675-png-and-img-1676-png-for-kitchens-img-1679-jpg-for-bathroom-hallway-for-436-whitener-dr-organize-photos-by-room-type-in-natural-flow-kitchen-bedroom-bathroom-exterior-for-526-whitener-dr-use-a-selection-from-these-same-photos-to-replace-all-placeholder-images",
+      "featureTitle": "Replace all PropertyCard image arrays in frontend/src/pages/UnitsPage.tsx with the 8 uploaded real property photos (08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg for bathroom, IMG_1678.PNG and IMG_1677.jpg for bedrooms, IMG_1680.PNG for bedroom with closet, e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp for exterior, IMG_1675.PNG and IMG_1676.PNG for kitchens, IMG_1679.jpg for bathroom hallway). For 436 Whitener Dr, organize photos by room type in natural flow (kitchen → bedroom → bathroom → exterior). For 526 Whitener Dr, use a selection from these same photos to replace all placeholder images.",
+      "files": [
+        "frontend/src/pages/UnitsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-site-wide-color-scheme-from-the-current-warm-earth-tone-palette-terracotta-primary-sage-secondary-amber-accent-to-a-blue-and-white-palette-modify-the-css-custom-properties-in-frontend-src-index-css-to-use-blue-as-the-primary-color-and-white-as-the-background-secondary-color-maintaining-appropriate-contrast-ratios-for-accessibility-update-both-light-and-dark-mode-color-variables",
+      "featureTitle": "Update the site-wide color scheme from the current warm earth-tone palette (terracotta primary, sage secondary, amber accent) to a blue and white palette. Modify the CSS custom properties in frontend/src/index.css to use blue as the primary color and white as the background/secondary color, maintaining appropriate contrast ratios for accessibility. Update both light and dark mode color variables.",
+      "files": [
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

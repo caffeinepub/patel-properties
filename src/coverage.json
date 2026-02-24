@@ -1,0 +1,50 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-24T02:30:12.933Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-18",
+        "summary": "Replace all PropertyCard image arrays in frontend/src/pages/UnitsPage.tsx with the 8 uploaded real property photos (08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg for bathroom, IMG_1678.PNG and IMG_1677.jpg for bedrooms, IMG_1680.PNG for bedroom with closet, e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp for exterior, IMG_1675.PNG and IMG_1676.PNG for kitchens, IMG_1679.jpg for bathroom hallway). For 436 Whitener Dr, organize photos by room type in natural flow (kitchen → bedroom → bathroom → exterior). For 526 Whitener Dr, use a selection from these same photos to replace all placeholder images.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/UnitsPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/UnitsPage.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Update the site-wide color scheme from the current warm earth-tone palette (terracotta primary, sage secondary, amber accent) to a blue and white palette. Modify the CSS custom properties in frontend/src/index.css to use blue as the primary color and white as the background/secondary color, maintaining appropriate contrast ratios for accessibility. Update both light and dark mode color variables.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/index.css",
+    "frontend/src/pages/UnitsPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Rental property management website for Patel Properties in Dalton, GA. Features: available rental units display, photo galleries, downloadable rental application PDF, contact forms, property inquiry system, and informational pages about the rental process.",
+  "architectural_notes": [
+    "Multi-page website structure: Home, Available Units, Apply, Contact, About/FAQs",
+    "Business info: Patel Properties, phone 224-386-8378, head office 526 Whitener Dr, Dalton GA",
+    "Two rental properties: 526 Whitener Dr (2bed/1.5bath, 6 units) and 436 Whitener Dr (2bed/1bath, 6 units)",
+    "PDF download functionality for rental application",
+    "Contact form with property interest dropdown",
+    "SEO requirements: page titles include 'Patel Properties Rental Homes Dalton GA'",
+    "Color scheme: blue and white palette replacing earth tones",
+    "Real property photos uploaded by user (8 images: kitchen, bedrooms, bathroom, exterior)",
+    "436 Whitener Dr uses uploaded photos organized by room type",
+    "526 Whitener Dr uses selection from same uploaded photos"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-home-page-with-hero-section-displaying-patel-properties-dalton-ga-rentals-three-navigation-buttons-view-units-download-application-contact-us-and-intro-text-local-2-bedroom-rentals-easy-applications-personal-service",
+      "title": "Create a Home page with hero section displaying 'Patel Properties – Dalton, GA Rentals', three navigation buttons (View Units, Download Application, Contact Us), and intro text 'Local 2-Bedroom Rentals — Easy Applications & Personal Service.'",
+      "reqIds": [
+        "REQ-1",
+        "REQ-9"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-create-an-available-units-page-displaying-two-rental-properties-526-whitener-dr-dalton-ga-6-units-2-bed-1-5-bath-and-436-whitener-dr-dalton-ga-6-units-2-bed-1-bath-each-listing-must-include-a-photo-gallery-short-description-and-contact-for-availability-showings-button",
+      "title": "Create an Available Units page displaying two rental properties: 526 Whitener Dr, Dalton, GA (6 units, 2 bed / 1.5 bath) and 436 Whitener Dr, Dalton, GA (6 units, 2 bed / 1 bath). Each listing must include a photo gallery, short description, and 'Contact for Availability & Showings' button.",
+      "reqIds": [
+        "REQ-10",
+        "REQ-2"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-create-an-apply-page-with-a-prominent-download-rental-application-pdf-button-and-instructions-text-download-complete-and-submit-by-email-or-phone",
+      "title": "Create an Apply page with a prominent 'Download Rental Application PDF' button and instructions text: 'Download, complete, and submit by email or phone.'",
+      "reqIds": [
+        "REQ-11",
+        "REQ-3"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-create-a-contact-page-displaying-phone-number-224-386-8378-email-address-and-a-contact-form-with-fields-name-phone-email-property-interest-dropdown-selector-and-message",
+      "title": "Create a Contact page displaying phone number 224-386-8378, email address, and a contact form with fields: Name, Phone, Email, Property interest (dropdown selector), and Message.",
+      "reqIds": [
+        "REQ-12",
+        "REQ-4"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-create-an-about-faqs-page-with-a-short-introduction-about-patel-properties-local-rental-services-and-faq-section-covering-how-to-apply-response-time-and-walk-through-process",
+      "title": "Create an About/FAQs page with a short introduction about Patel Properties local rental services and FAQ section covering: how to apply, response time, and walk-through process.",
+      "reqIds": [
+        "REQ-13",
+        "REQ-5"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-implement-site-wide-navigation-with-links-home-available-units-apply-contact-about-ensure-mobile-friendly-responsive-layout-across-all-pages",
+      "title": "Implement site-wide navigation with links: Home | Available Units | Apply | Contact | About. Ensure mobile-friendly responsive layout across all pages.",
+      "reqIds": [
+        "REQ-14",
+        "REQ-6"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-set-page-titles-to-include-patel-properties-rental-homes-dalton-ga-for-seo-optimization",
+      "title": "Set page titles to include 'Patel Properties Rental Homes Dalton GA' for SEO optimization.",
+      "reqIds": [
+        "REQ-15",
+        "REQ-7"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-establish-a-professional-clean-visual-design-theme-with-warm-inviting-colors-suitable-for-a-local-rental-property-business-use-a-color-palette-that-conveys-trust-and-approachability-earth-tones-soft-greens-or-warm-neutrals-clean-typography-with-good-readability-and-spacious-layouts-that-highlight-property-information-and-contact-options",
+      "title": "Establish a professional, clean visual design theme with warm, inviting colors suitable for a local rental property business. Use a color palette that conveys trust and approachability (earth tones, soft greens, or warm neutrals), clean typography with good readability, and spacious layouts that highlight property information and contact options.",
+      "reqIds": [
+        "REQ-16",
+        "REQ-8"
+      ],
+      "version": 2
+    },
+    {
+      "id": "feature-render-all-generated-property-images-as-static-assets-in-frontend-public-assets-generated-for-use-in-photo-galleries-and-hero-sections",
+      "title": "Render all generated property images as static assets in frontend/public/assets/generated for use in photo galleries and hero sections.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-all-propertycard-image-arrays-in-frontend-src-pages-unitspage-tsx-with-the-8-uploaded-real-property-photos-08b3a2ed-d26f-4890-8fdc-bffb02f25a5a-jpg-for-bathroom-img-1678-png-and-img-1677-jpg-for-bedrooms-img-1680-png-for-bedroom-with-closet-e7f5f1f2c6f344386f758f1572261600-cc-ft-768-webp-for-exterior-img-1675-png-and-img-1676-png-for-kitchens-img-1679-jpg-for-bathroom-hallway-for-436-whitener-dr-organize-photos-by-room-type-in-natural-flow-kitchen-bedroom-bathroom-exterior-for-526-whitener-dr-use-a-selection-from-these-same-photos-to-replace-all-placeholder-images",
+      "title": "Replace all PropertyCard image arrays in frontend/src/pages/UnitsPage.tsx with the 8 uploaded real property photos (08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg for bathroom, IMG_1678.PNG and IMG_1677.jpg for bedrooms, IMG_1680.PNG for bedroom with closet, e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp for exterior, IMG_1675.PNG and IMG_1676.PNG for kitchens, IMG_1679.jpg for bathroom hallway). For 436 Whitener Dr, organize photos by room type in natural flow (kitchen → bedroom → bathroom → exterior). For 526 Whitener Dr, use a selection from these same photos to replace all placeholder images.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-site-wide-color-scheme-from-the-current-warm-earth-tone-palette-terracotta-primary-sage-secondary-amber-accent-to-a-blue-and-white-palette-modify-the-css-custom-properties-in-frontend-src-index-css-to-use-blue-as-the-primary-color-and-white-as-the-background-secondary-color-maintaining-appropriate-contrast-ratios-for-accessibility-update-both-light-and-dark-mode-color-variables",
+      "title": "Update the site-wide color scheme from the current warm earth-tone palette (terracotta primary, sage secondary, amber accent) to a blue and white palette. Modify the CSS custom properties in frontend/src/index.css to use blue as the primary color and white as the background/secondary color, maintaining appropriate contrast ratios for accessibility. Update both light and dark mode color variables.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Home page with hero section, navigation buttons, and business intro",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Available Units page displaying two properties (526 & 436 Whitener Dr) with photo galleries, details, and contact buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Apply page with downloadable rental application PDF and instructions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Contact page with phone, email, and contact form (name, phone, email, property dropdown, message)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "About/FAQs page with business intro and rental process FAQs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Mobile-friendly responsive design with SEO-optimized page titles",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Patel Properties",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

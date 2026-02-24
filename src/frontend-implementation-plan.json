@@ -1,0 +1,42 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Replace property photos with real images and update color scheme to blue and white",
+  "requirements": [
+    {
+      "id": "REQ-18",
+      "summary": "Replace all PropertyCard placeholder images with uploaded real property photos organized by room type",
+      "acceptanceCriteria": [
+        "All 8 uploaded photos are integrated into the UnitsPage property galleries",
+        "436 Whitener Dr displays photos organized by room type in logical flow",
+        "526 Whitener Dr has all placeholder images replaced with selections from the uploaded photos",
+        "No AI-generated placeholder images remain on either property listing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/UnitsPage.tsx",
+          "operation": "modify",
+          "description": "Replace the PropertyCard image arrays for both 436 Whitener Dr and 526 Whitener Dr with the 8 uploaded real property photos. For 436 Whitener Dr, organize the photos in natural room flow: kitchen photos (IMG_1675.PNG, IMG_1676.PNG), bedroom photos (IMG_1678.PNG, IMG_1677.jpg, IMG_1680.PNG), bathroom photos (08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg, IMG_1679.jpg), and exterior photo (e7f5f1f2c6f344386f758f1572261600-cc_ft_768.webp). For 526 Whitener Dr, replace all existing placeholder images with a curated selection from these same 8 uploaded photos. Use the workspace file paths with the assets/ prefix (e.g., '/assets/IMG_1675.PNG', '/assets/08b3a2ed-d26f-4890-8fdc-bffb02f25a5a.jpg'). Ensure all AI-generated placeholder image references are removed from both property listings."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Update site-wide color scheme from warm earth tones to blue and white palette",
+      "acceptanceCriteria": [
+        "Primary color variables updated to blue shades in frontend/src/index.css",
+        "Background and secondary colors updated to white/light shades",
+        "Both light and dark mode color variables reflect the new blue and white scheme",
+        "All pages display the new color scheme consistently",
+        "Text contrast meets WCAG accessibility standards"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update the CSS custom properties to replace the current warm earth-tone palette (terracotta primary, sage secondary, amber accent) with a blue and white color scheme. Modify the --primary color variables to use blue shades (e.g., OKLCH blue values like 0.55 0.20 250 for medium blue), update --background and --secondary colors to white/light shades (e.g., OKLCH 1.0 0.0 0 for pure white or 0.98 0.01 250 for light blue-white), and adjust --accent colors to complementary blue tones. Update both light mode and dark mode color variable declarations. Ensure all color modifications maintain WCAG AA contrast ratios for accessibility (minimum 4.5:1 for normal text, 3:1 for large text)."
+        }
+      ]
+    }
+  ]
+}

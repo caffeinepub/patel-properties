@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router configuration for all pages (Home, Units, Apply, Contact, About) wrapped in a Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component providing consistent navigation header and footer with contact information and attribution across all pages.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation component with desktop horizontal menu and mobile sheet drawer, highlighting active routes.",
+  "frontend/src/components/PropertyCard.tsx": "Reusable property listing card with image carousel, property details (beds/baths/units), and contact button that navigates to contact form with pre-selected property.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero section featuring background image, three CTA buttons, features section, and call-to-action for viewing units.",
+  "frontend/src/pages/UnitsPage.tsx": "Available units page displaying two PropertyCard components for 526 and 436 Whitener Dr with real property photos organized by room type (exterior, kitchen, bedrooms, bathroom) replacing all placeholder images.",
+  "frontend/src/pages/ApplyPage.tsx": "Application page with prominent PDF download button, step-by-step instructions, and application requirements list.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with contact information cards (phone, email, office) and comprehensive contact form with property interest dropdown.",
+  "frontend/src/pages/AboutPage.tsx": "About page with company introduction, value propositions, and FAQ accordion covering application process, response times, and showings.",
+  "frontend/src/index.css": "Global styles with blue and white OKLCH color system for both light and dark modes, featuring vibrant blue primary colors and clean white backgrounds with proper contrast ratios.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color palette, Inter font family, and extended design tokens for the rental property theme.",
+  "frontend/src/main.tsx": "Application entry point with QueryClient, InternetIdentity provider, and Sonner toast notifications.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks if backend functionality is added."
+}

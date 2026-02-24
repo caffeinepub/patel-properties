@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend canister with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report documenting two high-confidence features: replacing PropertyCard placeholder images with 8 real property photos in UnitsPage.tsx, and updating the color scheme from warm earth tones to blue and white in index.css.",
+  "frontend-file-summaries.txt": "JSON object containing one-line summaries of all frontend source files, describing their purpose and key functionality.",
+  "frontend/index.css": "Global Tailwind CSS styles defining CSS custom properties for light and dark modes using OKLCH color space with grayscale values (no color saturation) for all theme variables.",
+  "frontend/index.html": "HTML entry point for the Patel Properties application with root div and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "TanStack Router configuration defining five routes (home, units, apply, contact, about) wrapped in a Layout component with type-safe router setup.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper providing Navigation header and footer with company info, contact details, and caffeine.ai attribution across all pages.",
+  "frontend/src/components/Navigation.tsx": "Responsive navigation component with desktop horizontal menu and mobile sheet drawer, highlighting active routes using TanStack Router state.",
+  "frontend/src/components/PropertyCard.tsx": "Reusable property card component with image carousel, property details (beds/baths/units), and contact button that navigates to contact page with pre-selected property.",
+  "frontend/src/hooks/useActor.ts": "React Query hook for managing ICP backend actor instances with Internet Identity authentication, automatically invalidating dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks to interact with backend; currently exports nothing as backend functionality is minimal for this static site.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a blue and white color scheme for light and dark modes, plus base styles for the application.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query, Internet Identity provider, and renders the root App component.",
+  "frontend/src/pages/AboutPage.tsx": "About page displaying company information for Patel Properties with feature highlights and an FAQ accordion section.",
+  "frontend/src/pages/ApplyPage.tsx": "Application page providing a downloadable rental application PDF with step-by-step instructions for completing and submitting via email or phone.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with company contact information cards and a form for submitting inquiries about rental properties.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero banner, feature highlights, and call-to-action buttons directing users to view units, apply, or contact the company.",
+  "frontend/src/pages/UnitsPage.tsx": "Available units page displaying property cards for two rental locations on Whitener Drive with details about bedrooms, bathrooms, and images.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration file defining custom color schemes using OKLCH color space, extended theme settings including typography, container queries, animations, and custom font families (Inter, Georgia).",
+  "project_state.json": "Project state document for Patel Properties rental website tracking implemented features including home page, available units listings for two properties (526 and 436 Whitener Dr), apply page with PDF download, contact form, and about/FAQ pages with blue/white color scheme."
+}
