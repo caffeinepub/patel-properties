@@ -89,10 +89,80 @@ export class ExternalBlob {
         return this;
     }
 }
+export interface Unit {
+    id: bigint;
+    bedrooms: bigint;
+    isAvailable: boolean;
+    description: string;
+    buildingAddress: string;
+    unitNumber: string;
+    bathrooms: number;
+    images: Array<string>;
+}
 export interface backendInterface {
+    addUnit(buildingAddress: string, unitNumber: string, bedrooms: bigint, bathrooms: number, description: string, images: Array<string>, isAvailable: boolean): Promise<bigint>;
+    deleteUnit(id: bigint): Promise<boolean>;
+    getUnits(): Promise<Array<Unit>>;
+    updateUnit(id: bigint, buildingAddress: string, unitNumber: string, bedrooms: bigint, bathrooms: number, description: string, images: Array<string>, isAvailable: boolean): Promise<boolean>;
 }
 export class Backend implements backendInterface {
     constructor(private actor: ActorSubclass<_SERVICE>, private _uploadFile: (file: ExternalBlob) => Promise<Uint8Array>, private _downloadFile: (file: Uint8Array) => Promise<ExternalBlob>, private processError?: (error: unknown) => never){}
+    async addUnit(arg0: string, arg1: string, arg2: bigint, arg3: number, arg4: string, arg5: Array<string>, arg6: boolean): Promise<bigint> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.addUnit(arg0, arg1, arg2, arg3, arg4, arg5, arg6);
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.addUnit(arg0, arg1, arg2, arg3, arg4, arg5, arg6);
+            return result;
+        }
+    }
+    async deleteUnit(arg0: bigint): Promise<boolean> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.deleteUnit(arg0);
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.deleteUnit(arg0);
+            return result;
+        }
+    }
+    async getUnits(): Promise<Array<Unit>> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.getUnits();
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.getUnits();
+            return result;
+        }
+    }
+    async updateUnit(arg0: bigint, arg1: string, arg2: string, arg3: bigint, arg4: number, arg5: string, arg6: Array<string>, arg7: boolean): Promise<boolean> {
+        if (this.processError) {
+            try {
+                const result = await this.actor.updateUnit(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7);
+                return result;
+            } catch (e) {
+                this.processError(e);
+                throw new Error("unreachable");
+            }
+        } else {
+            const result = await this.actor.updateUnit(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7);
+            return result;
+        }
+    }
 }
 export interface CreateActorOptions {
     agent?: Agent;

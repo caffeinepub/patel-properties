@@ -1,39 +1,51 @@
-import { useEffect, useState } from 'react';
-import { useSearch } from '@tanstack/react-router';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Textarea } from '@/components/ui/textarea';
-import { Phone, Mail, MapPin } from 'lucide-react';
-import { toast } from 'sonner';
+import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Textarea } from "@/components/ui/textarea";
+import { useSearch } from "@tanstack/react-router";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { useEffect, useState } from "react";
+import { toast } from "sonner";
 
 export default function ContactPage() {
   const search = useSearch({ strict: false }) as { property?: string };
   const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    email: '',
-    property: search.property || '',
-    message: '',
+    name: "",
+    phone: "",
+    email: "",
+    property: search.property || "",
+    message: "",
   });
 
   useEffect(() => {
-    document.title = 'Contact Us - Patel Properties Rental Homes Dalton GA';
+    document.title = "Contact Us - Patel Properties Rental Homes Dalton GA";
   }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // In a real application, this would send the form data to a backend
-    console.log('Form submitted:', formData);
-    toast.success('Thank you for your inquiry! We will contact you soon.');
+    console.log("Form submitted:", formData);
+    toast.success("Thank you for your inquiry! We will contact you soon.");
     setFormData({
-      name: '',
-      phone: '',
-      email: '',
-      property: '',
-      message: '',
+      name: "",
+      phone: "",
+      email: "",
+      property: "",
+      message: "",
     });
   };
 
@@ -43,7 +55,8 @@ export default function ContactPage() {
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
           <p className="text-lg text-muted-foreground">
-            Get in touch with us for inquiries, showings, or any questions about our rental properties.
+            Get in touch with us for inquiries, showings, or any questions about
+            our rental properties.
           </p>
         </div>
 
@@ -107,7 +120,8 @@ export default function ContactPage() {
             <CardHeader>
               <CardTitle>Send Us a Message</CardTitle>
               <CardDescription>
-                Fill out the form below and we'll get back to you as soon as possible.
+                Fill out the form below and we'll get back to you as soon as
+                possible.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -119,7 +133,9 @@ export default function ContactPage() {
                       id="name"
                       placeholder="Your full name"
                       value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                      onChange={(e) =>
+                        setFormData({ ...formData, name: e.target.value })
+                      }
                       required
                     />
                   </div>
@@ -130,7 +146,9 @@ export default function ContactPage() {
                       type="tel"
                       placeholder="(555) 123-4567"
                       value={formData.phone}
-                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      onChange={(e) =>
+                        setFormData({ ...formData, phone: e.target.value })
+                      }
                       required
                     />
                   </div>
@@ -143,7 +161,9 @@ export default function ContactPage() {
                     type="email"
                     placeholder="your.email@example.com"
                     value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                    onChange={(e) =>
+                      setFormData({ ...formData, email: e.target.value })
+                    }
                     required
                   />
                 </div>
@@ -152,7 +172,9 @@ export default function ContactPage() {
                   <Label htmlFor="property">Property Interest</Label>
                   <Select
                     value={formData.property}
-                    onValueChange={(value) => setFormData({ ...formData, property: value })}
+                    onValueChange={(value) =>
+                      setFormData({ ...formData, property: value })
+                    }
                   >
                     <SelectTrigger id="property">
                       <SelectValue placeholder="Select a property" />
@@ -176,7 +198,9 @@ export default function ContactPage() {
                     placeholder="Tell us about your inquiry, preferred move-in date, or any questions you have..."
                     rows={6}
                     value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    onChange={(e) =>
+                      setFormData({ ...formData, message: e.target.value })
+                    }
                     required
                   />
                 </div>

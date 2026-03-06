@@ -8,10 +8,94 @@
 
 import { IDL } from '@icp-sdk/core/candid';
 
-export const idlService = IDL.Service({});
+export const Unit = IDL.Record({
+  'id' : IDL.Nat,
+  'bedrooms' : IDL.Nat,
+  'isAvailable' : IDL.Bool,
+  'description' : IDL.Text,
+  'buildingAddress' : IDL.Text,
+  'unitNumber' : IDL.Text,
+  'bathrooms' : IDL.Float64,
+  'images' : IDL.Vec(IDL.Text),
+});
+
+export const idlService = IDL.Service({
+  'addUnit' : IDL.Func(
+      [
+        IDL.Text,
+        IDL.Text,
+        IDL.Nat,
+        IDL.Float64,
+        IDL.Text,
+        IDL.Vec(IDL.Text),
+        IDL.Bool,
+      ],
+      [IDL.Nat],
+      [],
+    ),
+  'deleteUnit' : IDL.Func([IDL.Nat], [IDL.Bool], []),
+  'getUnits' : IDL.Func([], [IDL.Vec(Unit)], ['query']),
+  'updateUnit' : IDL.Func(
+      [
+        IDL.Nat,
+        IDL.Text,
+        IDL.Text,
+        IDL.Nat,
+        IDL.Float64,
+        IDL.Text,
+        IDL.Vec(IDL.Text),
+        IDL.Bool,
+      ],
+      [IDL.Bool],
+      [],
+    ),
+});
 
 export const idlInitArgs = [];
 
-export const idlFactory = ({ IDL }) => { return IDL.Service({}); };
+export const idlFactory = ({ IDL }) => {
+  const Unit = IDL.Record({
+    'id' : IDL.Nat,
+    'bedrooms' : IDL.Nat,
+    'isAvailable' : IDL.Bool,
+    'description' : IDL.Text,
+    'buildingAddress' : IDL.Text,
+    'unitNumber' : IDL.Text,
+    'bathrooms' : IDL.Float64,
+    'images' : IDL.Vec(IDL.Text),
+  });
+  
+  return IDL.Service({
+    'addUnit' : IDL.Func(
+        [
+          IDL.Text,
+          IDL.Text,
+          IDL.Nat,
+          IDL.Float64,
+          IDL.Text,
+          IDL.Vec(IDL.Text),
+          IDL.Bool,
+        ],
+        [IDL.Nat],
+        [],
+      ),
+    'deleteUnit' : IDL.Func([IDL.Nat], [IDL.Bool], []),
+    'getUnits' : IDL.Func([], [IDL.Vec(Unit)], ['query']),
+    'updateUnit' : IDL.Func(
+        [
+          IDL.Nat,
+          IDL.Text,
+          IDL.Text,
+          IDL.Nat,
+          IDL.Float64,
+          IDL.Text,
+          IDL.Vec(IDL.Text),
+          IDL.Bool,
+        ],
+        [IDL.Bool],
+        [],
+      ),
+  });
+};
 
 export const init = ({ IDL }) => { return []; };
